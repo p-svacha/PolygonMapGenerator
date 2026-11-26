@@ -35,7 +35,7 @@ namespace ElectionTactics
                 $"New District: {District.Name}",
                 $"{District.Name} Comes to the Table",
                 $"The Map Grows with {District.Name}",
-                $"The Next District is {District.Name}",
+                $"The New District is {District.Name}",
                 $"{District.Name} Becomes the {numDistrict.ToOrdinal()} District",
                 $"District #{numDistrict}: {District.Name}",
                 $"{District.Name} Enters the Fold",
